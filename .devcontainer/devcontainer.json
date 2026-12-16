@@ -1,0 +1,12 @@
+{
+  "name": "Udacity • Agentic AI Engineer with LangChain and LangGraph",
+  "dockerComposeFile": "compose.yaml",
+  "service": "agentic-ai-engineer-langchain-langgraph",
+  "runServices": [
+    "agentic-ai-engineer-langchain-langgraph"
+  ],
+  "shutdownAction": "none",
+  "workspaceFolder": "/workspaces/udacity-agentic-ai-engineer-langchain-langgraph",
+  "postCreateCommand": "bash .devcontainer/setup.sh",
+  "waitFor": "postCreateCommand"
+}
